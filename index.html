@@ -30,18 +30,18 @@
 <div class="table-scroll"><table class="wide" id="catalog"><thead><tr><th>模型 / 项目</th><th>开放情况</th><th>适用角色与边界</th></tr></thead><tbody>
 <tr data-kind="open"><td><a href="https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct">Qwen2.5-VL-7B</a></td><td>开放 · Apache-2.0</td><td>历史基线。可做读码和图文问答，不把本型号许可外推至 72B。</td></tr>
 <tr data-kind="open"><td><a href="https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct">Qwen3-VL-8B</a> / <a href="https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct">32B</a></td><td>开放 · Apache-2.0</td><td>多图识别、定位和视频理解。32B 有工件基准；8B 可做适配对照。Instruct 与 Thinking 分测。</td></tr>
-<tr data-kind="open"><td><a href="https://huggingface.co/Qwen/Qwen3.5-9B">Qwen3.5-9B</a> / <a href="https://qwen.ai/blog?id=qwen3.5">27B、397B-A17B</a></td><td>开放权重 · 9B 为 Apache-2.0</td><td>原生图文融合，不带 VL 后缀也能看图。9B 有 MMAD 证据，27B 用于同规模对比，397B 用于离线对照。</td></tr>
-<tr data-kind="open"><td><a href="https://qwen.ai/blog?id=qwen3.6-27b">Qwen3.6-27B / 35B-A3B</a></td><td>开放权重 · 27B 为 Apache-2.0</td><td>Dense 和 MoE 两条路线。优先比较计数、定位、字符识别和端到端延迟。</td></tr>
+<tr data-kind="open"><td><a href="https://huggingface.co/Qwen/Qwen3.5-9B">Qwen3.5-9B</a> / <a href="https://huggingface.co/Qwen/Qwen3.5-27B">27B</a> / <a href="https://huggingface.co/Qwen/Qwen3.5-397B-A17B">397B-A17B</a></td><td>开放权重 · Apache-2.0</td><td>原生图文融合，不带 VL 后缀也能看图。9B 有 MMAD 证据，27B 用于同规模对比，397B 用于离线对照。</td></tr>
+<tr data-kind="open"><td><a href="https://huggingface.co/Qwen/Qwen3.6-27B">Qwen3.6-27B</a> / <a href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B">35B-A3B</a></td><td>开放权重 · Apache-2.0</td><td>Dense 和 MoE 两条路线。优先比较计数、定位、字符识别和端到端延迟。</td></tr>
 <tr data-kind="open"><td><a href="https://huggingface.co/Qwen/Qwen3.8-27B">Qwen3.8-27B</a></td><td>开放 · Apache-2.0</td><td>新一代稠密模型对照。通用检测有提升，不能据此推断细裂纹检出率。</td></tr>
 <tr data-kind="open"><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B</a></td><td>开放 · Apache-2.0</td><td>多模态 MoE。按完整权重、视觉编码和缓存核算显存，不能按激活参数量估算。</td></tr>
 <tr data-kind="open"><td><a href="https://huggingface.co/OpenGVLab/InternVL3_5-8B">InternVL3.5-8B</a></td><td>开放 · Apache-2.0</td><td>异构模型交叉验证；另有统一理解与生成的 InternVL-U 分支，不视为直接替代。</td></tr>
 <tr data-kind="open audio"><td><a href="https://huggingface.co/lmms-lab/LLaVA-OneVision-1.5-8B-Instruct">LLaVA-OneVision 1.5-8B</a> / <a href="https://huggingface.co/lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct">2.5-4B</a></td><td>开放 · Apache-2.0</td><td>1.5 公开训练框架和部分数据；2.5 可研究连续工序的流式视频理解。</td></tr>
-<tr data-kind="open"><td><a href="https://docs.cloud.google.com/gemini/platform/models/google-models">Gemma 4</a></td><td>开放权重</td><td>可做本地跨模型对照，和托管的 Gemini 系列区分。</td></tr>
-<tr data-kind="api"><td><a href="https://qwen.ai/research">Qwen4-Max</a></td><td>托管服务</td><td>复杂工艺条款与多视角复核；不是公开权重版 35B。</td></tr>
+<tr data-kind="open"><td><a href="https://huggingface.co/google/gemma-4-31B-it">Gemma 4-31B-it</a></td><td>开放权重 · Apache-2.0</td><td>可做本地跨模型对照，和托管的 Gemini 系列区分。</td></tr>
+<tr data-kind="api"><td><a href="https://qwen.ai/blog?id=qwen4-max">Qwen4-Max</a></td><td>托管服务</td><td>复杂工艺条款与多视角复核；不是公开权重版 35B。</td></tr>
 <tr data-kind="api audio"><td><a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a> / <a href="https://docs.cloud.google.com/gemini/platform/models/google-models">Gemini 4 Neon、Argon</a></td><td>托管服务</td><td>通用检测、复杂图文与视频对照。外发样本需有数据授权。</td></tr>
 <tr data-kind="api"><td><a href="https://platform.claude.com/docs/en/about-claude/models/overview">Claude Opus 5.6 / Fable 5.2</a></td><td>托管服务</td><td>图文工艺核对、复判解释；不要将其作为唯一真值来源。</td></tr>
 <tr data-kind="open feature"><td><a href="https://github.com/openai/CLIP">CLIP</a> / <a href="https://huggingface.co/google/siglip2-so400m-patch14-384">SigLIP 2 So400m</a></td><td>权重公开 · 仓库 MIT / Apache-2.0</td><td>零样本分类、标准件检索与粗筛。不同编码器的余弦值不可直接对比。</td></tr>
-<tr data-kind="open feature"><td><a href="https://qwen.ai/blog?id=qwen3-vl-embedding">Qwen3-VL-Embedding / Reranker</a></td><td>开放权重 · 2B / 8B</td><td>跨模态召回与精排；优先评估同型号、同姿态参考图的命中率。</td></tr>
+<tr data-kind="open feature"><td><a href="https://huggingface.co/Qwen/Qwen3-VL-Embedding-8B">Qwen3-VL-Embedding-8B</a> / <a href="https://huggingface.co/Qwen/Qwen3-VL-Reranker-8B">Reranker-8B</a></td><td>开放权重 · Apache-2.0</td><td>跨模态召回与精排；优先评估同型号、同姿态参考图的命中率。</td></tr>
 <tr data-kind="open feature"><td><a href="https://huggingface.co/IDEA-Research/grounding-dino-base">Grounding DINO Base</a></td><td>开放 · Apache-2.0</td><td>按文本提示框选部件，辅助标注；不是微裂纹分割器。</td></tr>
 <tr data-kind="feature audio"><td><a href="https://github.com/facebookresearch/ImageBind/blob/main/model_card.md">ImageBind</a></td><td>研究用途 · CC BY-NC-SA 4.0</td><td>图文、音频、深度、热成像与惯性数据对齐。不可按宽松商用许可使用。</td></tr>
 <tr data-kind="open audio"><td><a href="https://huggingface.co/Qwen/Qwen2-Audio-7B-Instruct">Qwen2-Audio-7B</a> / <a href="https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct">Qwen3-Omni-30B-A3B</a></td><td>开放 · Apache-2.0</td><td>前者面向音频，后者联合理解图像、声音、视频。用于声画辅助时需同步和消融。</td></tr>
@@ -49,7 +49,11 @@
 </tbody></table></div><div class="caption">开放权重 ≠ 全量训练数据公开 ≠ 不受限制商用。投产前核对具体模型、量化版本、底座、数据及组件许可证。表内仅是调研快照，不声明各家最新或最强。</div></div></section>
 <section id="industry"><div class="kicker">02 / INDUSTRIAL EVIDENCE</div><h2>同一模型，换成工件会怎样？</h2><p class="lead">先读工业数据，再看通用测试。下列两组结果均为论文公开数据，不是本站复测，也不是某条实际产线的验收值。每张表只在表内比较。</p>
 <div class="card"><div class="row"><h3>M3-AD · 三类场景的异常判别</h3><a class="caption" href="https://arxiv.org/html/2603.00055v1#S4.T1">原论文 v1 · 表 1 ↗</a></div><p>平衡准确率 =（不良品召回率 + 良品正确率）÷ 2。两类等权，无法单独反推出漏检率。切换任务观察排名变化，绿色条为经过工业适配的模型。</p><div class="tools" id="switch"><button data-col="2" aria-pressed="true">工业工件</button><button data-col="3" aria-pressed="false">电子元器件</button><button data-col="1" aria-pressed="false">表面纹理</button><button data-col="4" aria-pressed="false">三项均值</button></div><div id="plot" class="plot" aria-live="polite"></div><div class="caption">条长范围 0–100%，取论文 Bal 列。RA-Monitor 使用 Qwen3-VL-Instruct 底座，训练条件与原版不同。</div>
-<details><summary>展开 12 组原始数据 · 平衡准确率（%）</summary><div class="table-scroll"><table class="num mid" id="m3"><thead><tr><th>模型</th><th>纹理</th><th>工件</th><th>电子</th><th>均值</th></tr></thead><tbody>
+<p class="caption">商业模型名称沿用论文原表；这些是对应版本在同一次实验中的结果，不能代表当前 API。例：Gemini 2.5 Flash-Lite 在纹理上为 81.5%，在工件上为 59.0%，相差 22.5 个百分点。</p>
+<details><summary>展开 15 组论文数据 · 平衡准确率（%）</summary><div class="table-scroll"><table class="num mid" id="m3"><thead><tr><th>模型</th><th>纹理</th><th>工件</th><th>电子</th><th>均值</th></tr></thead><tbody>
+<tr><td>GPT-5.1-nano</td><td>83.2</td><td>67.7</td><td>61.9</td><td>70.9</td></tr>
+<tr><td>GPT-5.1-mini</td><td>84.2</td><td>56.3</td><td>63.9</td><td>68.1</td></tr>
+<tr><td>Gemini 2.5 Flash-Lite</td><td>81.5</td><td>59.0</td><td>56.9</td><td>65.8</td></tr>
 <tr><td>Qwen2.5-VL 3B</td><td>65.8</td><td>56.2</td><td>52.9</td><td>58.3</td></tr>
 <tr><td>Qwen2.5-VL 7B</td><td>75.9</td><td>58.8</td><td>52.3</td><td>62.3</td></tr>
 <tr><td>Qwen2.5-VL 72B</td><td>80.4</td><td>69.2</td><td>62.6</td><td>70.7</td></tr>
@@ -64,7 +68,7 @@
 <tr><td>RA-Monitor 8B</td><td>88.2</td><td>74.7</td><td>77.4</td><td>80.1</td></tr>
 </tbody></table></div><small>均值沿用论文报告的舍入值；Qwen2.5-VL 为 Instruct。表 1 的分项不含逻辑场景。</small></details></div>
 <div class="grid"><article class="card"><h3>32B 与 72B</h3><p>Qwen3-VL-32B 的电子元器件得分比 Qwen2.5-VL-72B 高 14.9 个百分点。但 4B 在工件上也超过了 8B，不能只按参数量排序。</p></article><article class="card"><h3>思考模式有取舍</h3><p>同为 Qwen3-VL-8B，Thinking 相对 Instruct 在纹理上高 15.5 个百分点，在工件和电子元器件上分别低 6.5 和 11.3 个百分点。</p></article><article class="card"><h3>适配不等于全面领先</h3><p>RA-Monitor-4B 均值比原版 32B 高 0.9 个百分点，但工件低 0.9，电子低 0.4。没有重复运行或区间估计，不宜夸大小差距。</p></article></div>
-<div class="card"><div class="row"><h3>MMAD · 判断、分类与定位是三件事</h3><a class="caption" href="https://arxiv.org/html/2604.12440v3">IAD-Unify v3 · 表 1 ↗</a></div><p>固定一张参考图的问答测试，8,366 张图像、39,670 个问题。异常判断用平衡准确率，其余分项用准确率；Macro₇ 还包括物体分类与物体分析。下表为节选，单位 %。</p>
+<div class="card"><div class="row"><h3>MMAD · 判断、分类与定位是三件事</h3><a class="caption" href="https://arxiv.org/html/2604.12440v3">IAD-Unify v3 · 表 1 ↗</a></div><p>按 IAD-Unify v3 的单参考图协议，评测覆盖 8,366 张图像、39,670 个问题，各数据集等权。异常判断用平衡准确率，其余分项用准确率；Macro₇ 还包括物体分类与物体分析。不要与增加模板检索或工具调用的分数混排。下表为节选，单位 %。</p>
 <div class="table-scroll"><table class="num wide"><thead><tr><th>模型</th><th>异常判断</th><th>缺陷分类</th><th>缺陷定位</th><th>描述</th><th>分析</th><th>Macro₇</th></tr></thead><tbody>
 <tr><td>Gemma3-4B</td><td>57.91</td><td>37.42</td><td>36.16</td><td>46.83</td><td>76.88</td><td>59.14</td></tr>
 <tr><td>LLaVA-NeXT-34B</td><td>58.46</td><td>49.12</td><td>53.74</td><td>70.88</td><td>80.91</td><td>67.53</td></tr>
